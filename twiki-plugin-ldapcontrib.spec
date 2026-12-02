@@ -8,7 +8,7 @@
 
 Name:		twiki-plugin-ldapcontrib
 Version:	2.99.7
-Release:	4
+Release:	5
 Summary:	LDAP services for TWiki
 License:	GPL
 Group:		System/Servers
